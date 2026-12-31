@@ -97,8 +97,8 @@ This is an **interactive, multilingual CV** designed for **Iqbolshoh Ilhomjonov*
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Iqbolshoh/multilingual-developer-cv.git
-cd multilingual-developer-cv
+git clone https://github.com/Iqbolshoh/html-multilingual-cv.git
+cd html-multilingual-cv
 ```
 
 ## 👨‍💻 Author
