@@ -301,15 +301,15 @@
             
             <div class="info-item">
                 <span class="info-icon">📍</span>
-                <span>Samarkand, Uzbekistan</span>
+                <span id="locationInfo">Samarkand, Uzbekistan</span>
             </div>
             <div class="info-item">
                 <span class="info-icon">🎓</span>
-                <span>Samarkand State University · 4th year</span>
+                <span id="universityInfo">Samarkand State University · 4th year</span>
             </div>
             <div class="info-item">
                 <span class="info-icon">💼</span>
-                <span>3+ years experience</span>
+                <span id="yearsInfo">5+ years experience</span>
             </div>
             <div class="info-item">
                 <span class="info-icon">🗣️</span>
@@ -317,10 +317,10 @@
             </div>
             
             <div class="social-links">
-                <a href="https://github.com/iqbolshoh" target="_blank">🔗 GH</a>
-                <a href="#">💬 TG</a>
-                <a href="#">📧 Mail</a>
-                <a href="#">🔷 IN</a>
+                <a href="https://github.com/iqbolshoh" target="_blank" rel="noopener" title="GitHub">🔗 GH</a>
+                <a href="https://t.me/+998997799333" target="_blank" rel="noopener" title="Telegram">💬 TG</a>
+                <a href="mailto:iilhomjonov777@gmail.com" title="iilhomjonov777@gmail.com">📧 Mail</a>
+                <a href="https://linkedin.com/in/iqbolshoh" target="_blank" rel="noopener" title="LinkedIn">🔷 IN</a>
             </div>
         </div>
 
@@ -340,10 +340,14 @@
     // Multilingual content
     const content = {
         en: {
+            labels: { about: "About Me", experience: "Experience", skills: "Tech Skills", toast: "✅ Language changed!" },
+            location: "Samarkand, Uzbekistan",
+            university: "Samarkand State University · 4th year",
+            years: "5+ years experience",
             name: "Iqbolshoh",
             title: "Full-Stack Developer",
-            bio: "🚀 Passionate Full-Stack Developer from Samarkand, Uzbekistan. I blend creativity with clean code to build user-centric digital experiences. Over 3 years of experience in web development, working with modern frameworks and technologies. Love solving complex problems and learning new things every day.",
-            skills: ["JavaScript/TypeScript", "React.js", "Node.js", "Python", "HTML/CSS", "Tailwind", "Git/GitHub"],
+            bio: "🚀 Passionate Full-Stack Developer from Samarkand, Uzbekistan. I blend creativity with clean code to build user-centric digital experiences. Over 5 years of experience in web development, working with modern frameworks and technologies. Love solving complex problems and learning new things every day.",
+            skills: ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Sass", "Tailwind CSS", "React", "PHP", "Laravel", "MySQL", "REST API"],
             experience: [
                 { title: "Full-Stack Developer · Freelance", date: "2022 – Present", desc: "Built 20+ web applications for international clients." },
                 { title: "Software Engineering Intern", date: "2023 – 2024", desc: "Worked on scalable backend services and API integrations." }
@@ -351,10 +355,14 @@
             languagesList: "English (Fluent), Russian (Advanced), Uzbek (Native), Tajik (Native), Persian (Conversational)"
         },
         ru: {
+            labels: { about: "Обо мне", experience: "Опыт", skills: "Навыки", toast: "✅ Язык изменён!" },
+            location: "Самарканд, Узбекистан",
+            university: "Самаркандский государственный университет · 4 курс",
+            years: "Опыт 5+ лет",
             name: "Икболшох",
             title: "Full-Stack Разработчик",
-            bio: "🚀 Увлечённый Full-Stack разработчик из Самарканда, Узбекистан. Сочетаю креативность и чистый код для создания цифровых продуктов. Более 3 лет опыта в веб-разработке, работаю с современными фреймворками. Люблю решать сложные задачи.",
-            skills: ["JavaScript/TypeScript", "React.js", "Node.js", "Python", "HTML/CSS", "Tailwind", "Git/GitHub"],
+            bio: "🚀 Увлечённый Full-Stack разработчик из Самарканда, Узбекистан. Сочетаю креативность и чистый код для создания цифровых продуктов. Более 5 лет опыта в веб-разработке, работаю с современными фреймворками. Люблю решать сложные задачи.",
+            skills: ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Sass", "Tailwind CSS", "React", "PHP", "Laravel", "MySQL", "REST API"],
             experience: [
                 { title: "Full-Stack Разработчик · Фриланс", date: "2022 – настоящее", desc: "Создал 20+ веб-приложений для международных клиентов." },
                 { title: "Стажёр по разработке ПО", date: "2023 – 2024", desc: "Работал над бэкенд-сервисами и API." }
@@ -362,21 +370,29 @@
             languagesList: "Английский (Свободно), Русский (Продвинутый), Узбекский (Родной), Таджикский (Родной), Персидский (Разговорный)"
         },
         uz: {
+            labels: { about: "Men haqimda", experience: "Tajriba", skills: "Texnik könikmalar", toast: "✅ Til özgartirildi!" },
+            location: "Samarqand, Özbekiston",
+            university: "Samarqand davlat universiteti · 4-kurs",
+            years: "5+ yillik tajriba",
             name: "Iqbolshoh",
             title: "Full-Stack Dasturçi",
-            bio: "🚀 Samarqandlik iştiyoqli Full-Stack dasturçi. Men kreativlik va toza kodni birlaştirib, foydalanuvçilarga yönaltirilgan raqamli tajribalar yarataman. 3 yildan ortiq veb-dasturlash tajribasiga egaman.",
-            skills: ["JavaScript/TypeScript", "React.js", "Node.js", "Python", "HTML/CSS", "Tailwind", "Git/GitHub"],
+            bio: "🚀 Samarqandlik iştiyoqli Full-Stack dasturçi. Men kreativlik va toza kodni birlaştirib, foydalanuvçilarga yönaltirilgan raqamli tajribalar yarataman. 5 yildan ortiq veb-dasturlash tajribasiga egaman.",
+            skills: ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Sass", "Tailwind CSS", "React", "PHP", "Laravel", "MySQL", "REST API"],
             experience: [
                 { title: "Full-Stack Dasturçi · Freelance", date: "2022 – hozir", desc: "Xalqaro mijozlar uçun 20+ veb-ilova yaratdim." },
                 { title: "Dasturiy ta'minot stajyori", date: "2023 – 2024", desc: "Backend xizmatlar va API integratsiyalari ustida işladim." }
             ],
-            languagesList: "Ingliz (Bepul), Rus (Yuqori), Özbek (Ona tili), Tojik (Ona tili), Fors (Sözlaşuv)"
+            languagesList: "Ingliz (Ravon), Rus (Yuqori), Özbek (Ona tili), Tojik (Ona tili), Fors (Sözlaşuv)"
         },
         tj: {
+            labels: { about: "Дар бораи ман", experience: "Таҷриба", skills: "Малакаҳои техникӣ", toast: "✅ Забон иваз шуд!" },
+            location: "Самарқанд, Ӯзбекистон",
+            university: "Донишгоҳи давлатии Самарқанд · курси 4",
+            years: "5+ сол таҷриба",
             name: "Иқболшоҳ",
             title: "Таҳиягари Full-Stack",
-            bio: "🚀 Таҳиягари боистеъдоди Full-Stack аз Самарқанд, Ӯзбекистон. Ман эҷодиёт ва рамзи тозаро барои эҷоди таҷрибаҳои рақамии корбарӣ муттаҳид мекунам. Беш аз 3 сол таҷриба дар соҳаи веб.",
-            skills: ["JavaScript/TypeScript", "React.js", "Node.js", "Python", "HTML/CSS", "Tailwind", "Git/GitHub"],
+            bio: "🚀 Таҳиягари боистеъдоди Full-Stack аз Самарқанд, Ӯзбекистон. Ман эҷодиёт ва рамзи тозаро барои эҷоди таҷрибаҳои рақамии корбарӣ муттаҳид мекунам. Беш аз 5 сол таҷриба дар соҳаи веб.",
+            skills: ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Sass", "Tailwind CSS", "React", "PHP", "Laravel", "MySQL", "REST API"],
             experience: [
                 { title: "Таҳиягари Full-Stack · Фриланс", date: "2022 – ҳозир", desc: "Барои муштариёни байналмилалӣ 20+ барномаи веб сохтам." },
                 { title: "Коромӯзи нармафзор", date: "2023 – 2024", desc: "Дар бораи хидматҳои бэкенд ва API кор кардам." }
@@ -384,10 +400,14 @@
             languagesList: "Англисӣ (равон), Русӣ (пешрафта), Ӯзбекӣ (модарӣ), Тоҷикӣ (модарӣ), Форсӣ (гуфтугӯ)"
         },
         fa: {
+            labels: { about: "درباره من", experience: "سوابق کاری", skills: "مهارت‌های فنی", toast: "✅ زبان تغییر کرد!" },
+            location: "سمرقند، ازبکستان",
+            university: "دانشگاه دولتی سمرقند · سال چهارم",
+            years: "بیش از ۵ سال تجربه",
             name: "اقبالشاه",
             title: "توسعه‌دهنده فول‌استک",
-            bio: "🚀 توسعه‌دهنده فول‌استک از سمرقند، ازبکستان. خلاقیت و کد پاک را برای ساخت تجربیات دیجیتال کاربرمحور ترکیب می‌کنم. بیش از ۳ سال سابقه در توسعه وب.",
-            skills: ["JavaScript/TypeScript", "React.js", "Node.js", "Python", "HTML/CSS", "Tailwind", "Git/GitHub"],
+            bio: "🚀 توسعه‌دهنده فول‌استک از سمرقند، ازبکستان. خلاقیت و کد پاک را برای ساخت تجربیات دیجیتال کاربرمحور ترکیب می‌کنم. بیش از ۵ سال سابقه در توسعه وب.",
+            skills: ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap", "Sass", "Tailwind CSS", "React", "PHP", "Laravel", "MySQL", "REST API"],
             experience: [
                 { title: "توسعه‌دهنده فول‌استک · فریلنس", date: "۲۰۲۲ – اکنون", desc: "بیش از ۲۰ برنامه وب برای مشتریان بین‌المللی ساخته‌ام." },
                 { title: "کارآموز مهندسی نرم‌افزار", date: "۲۰۲۳ – ۲۰۲۴", desc: "روی سرویس‌های بک‌اند و ادغام API کار کردم." }
@@ -397,21 +417,30 @@
     };
 
     let currentLang = "en";
+    let toastTimer;
 
-    function updateLanguage(lang) {
+    function updateLanguage(lang, notify = true) {
         currentLang = lang;
         const data = content[lang];
+
+        // language and text direction of the CV cards (Persian is right-to-left)
+        const grid = document.querySelector(".cv-grid");
+        grid.lang = lang === "tj" ? "tg" : lang;
+        grid.dir = lang === "fa" ? "rtl" : "ltr";
         
         // update name & title
         document.getElementById("nameDisplay").innerText = data.name;
         document.getElementById("titleDisplay").innerText = data.title;
-        document.getElementById("languagesInfo").innerHTML = `🗣️ ${data.languagesList}`;
+        document.getElementById("languagesInfo").innerText = data.languagesList;
+        document.getElementById("locationInfo").innerText = data.location;
+        document.getElementById("universityInfo").innerText = data.university;
+        document.getElementById("yearsInfo").innerText = data.years;
         
         // dynamic right column
         const dynamicDiv = document.getElementById("dynamicContent");
         
         // build experience HTML
-        let expHTML = `<div class="section-title">💼 Experience</div>`;
+        let expHTML = `<div class="section-title">💼 ${data.labels.experience}</div>`;
         data.experience.forEach(exp => {
             expHTML += `
                 <div class="experience-item">
@@ -423,7 +452,7 @@
         });
         
         // skills HTML
-        let skillsHTML = `<div class="section-title" style="margin-top: 20px;">🛠️ Tech Skills</div>
+        let skillsHTML = `<div class="section-title" style="margin-top: 20px;">🛠️ ${data.labels.skills}</div>
                          <div class="skills">`;
         data.skills.forEach(skill => {
             skillsHTML += `<span class="skill-tag">${skill}</span>`;
@@ -431,7 +460,7 @@
         skillsHTML += `</div>`;
         
         const fullHTML = `
-            <div class="section-title">📖 About Me</div>
+            <div class="section-title">📖 ${data.labels.about}</div>
             <div class="bio-text">${data.bio}</div>
             ${expHTML}
             ${skillsHTML}
@@ -439,12 +468,16 @@
         
         dynamicDiv.innerHTML = fullHTML;
         
-        // show toast notification
-        const toast = document.getElementById("toast");
-        toast.classList.add("show");
-        setTimeout(() => {
-            toast.classList.remove("show");
-        }, 1800);
+        // show toast notification (only when the visitor switches)
+        if (notify) {
+            const toast = document.getElementById("toast");
+            toast.innerText = data.labels.toast;
+            toast.classList.add("show");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.remove("show");
+            }, 1800);
+        }
         
         // save to localStorage
         localStorage.setItem("preferredLang", lang);
@@ -467,7 +500,7 @@
         currentLang = savedLang;
     }
     
-    updateLanguage(currentLang);
+    updateLanguage(currentLang, false);
     setActiveButton(currentLang);
     
     // event listeners for language buttons

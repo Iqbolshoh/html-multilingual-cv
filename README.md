@@ -1,6 +1,6 @@
 # 🌍 Multilingual CV — Iqbolshoh Ilhomjonov
 
-A one-page, interactive developer CV that speaks **five languages**: English, Russian, Uzbek, Tajik and Persian. 🗣 Pick a language and the name, title, bio, experience and language list switch instantly, with no page reload. Your choice is remembered for the next visit. 💾
+A one-page, interactive developer CV that speaks **five languages**: English, Russian, Uzbek, Tajik and Persian. 🗣 Pick a language and the whole CV (name, title, profile details, bio, experience, section titles) switches instantly, with no page reload. Your choice is remembered for the next visit. 💾
 
 One `index.html` file: plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 
@@ -29,12 +29,13 @@ One `index.html` file: plain **HTML, CSS and JavaScript**. No build step, no dep
 ## ✨ Features
 
 - 🌐 **Five languages:** English, Russian, Uzbek, Tajik and Persian, switched with one click.
-- 🔄 **Instant switching:** the bio, experience, skills and spoken-language list are rebuilt in place, without a reload.
+- 🔄 **Instant switching:** the profile details, bio, experience, section titles and spoken-language list are rebuilt in place, without a reload.
+- ↔️ **Right-to-left Persian:** the CV cards switch to RTL layout for Persian.
 - 💾 **Remembers your choice:** the selected language is saved in `localStorage` and restored on the next visit.
 - 🔘 **Active state:** the current language button is highlighted with a gradient.
-- 🍞 **Toast notice:** a short "Language changed!" message confirms each switch.
+- 🍞 **Toast notice:** a short "Language changed!" message, in the chosen language, confirms each switch (not shown on page load).
 - 🧊 **Glassmorphism design:** blurred translucent cards on a deep purple gradient.
-- 🪪 **Profile card:** avatar, name, title, location, university, experience and spoken languages.
+- 🪪 **Profile card:** avatar, name, title, location, university, experience, spoken languages and working contact links (GitHub, Telegram, Email, LinkedIn).
 - 💼 **Experience timeline** and 🛠 **skill tags** in the content card.
 - 📱 **Responsive:** two columns on desktop, one column below 850 px.
 
@@ -64,7 +65,7 @@ One `index.html` file: plain **HTML, CSS and JavaScript**. No build step, no dep
 
 1. 🖱 Open the page. It starts in English, or in the language you picked last time.
 2. 🌐 Click a language button: **English**, **Russian**, **Uzbek**, **Tajik** or **Persian (Farsi)**.
-3. 📖 The name, title, bio, experience, skills and language list change at once.
+3. 📖 The name, title, profile details, bio, experience and section titles change at once.
 4. 🔁 Reload the page: your language is still selected.
 
 ## 🚀 Getting Started
@@ -97,7 +98,11 @@ All text lives in the `content` object inside the `<script>` block of `index.htm
 
 ```js
 const content = {
-  en: { name, title, bio, skills: [...], experience: [{ title, date, desc }], languagesList },
+  en: {
+    labels: { about, experience, skills, toast },
+    location, university, years,
+    name, title, bio, skills: [...], experience: [{ title, date, desc }], languagesList
+  },
   ru: { ... }, uz: { ... }, tj: { ... }, fa: { ... }
 };
 ```
