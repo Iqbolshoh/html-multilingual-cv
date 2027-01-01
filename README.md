@@ -1,198 +1,153 @@
-# 🌍 5 Languages CV | Multilingual Developer Portfolio
+# 🌍 Multilingual CV — Iqbolshoh Ilhomjonov
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+A one-page, interactive developer CV that speaks **five languages**: English, Russian, Uzbek, Tajik and Persian. 🗣 Pick a language and the name, title, bio, experience and language list switch instantly, with no page reload. Your choice is remembered for the next visit. 💾
 
-> **From Samarkand to the World — Connecting cultures through code**
+One `index.html` file: plain **HTML, CSS and JavaScript**. No build step, no dependencies. ⚡
 
-![Preview](https://via.placeholder.com/1200x630/0f0c29/a855f7?text=5+Languages+CV)
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Languages-EN%20%7C%20RU%20%7C%20UZ%20%7C%20TJ%20%7C%20FA-blue.svg?style=for-the-badge" alt="EN, RU, UZ, TJ, FA">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="MIT License">
+</p>
 
-## ✨ Live Demo
+## 📚 Table of Contents
 
-🔗 [View Live Demo](https://your-username.github.io/5-languages-cv/)
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🕹 How to Use](#-how-to-use)
+- [🚀 Getting Started](#-getting-started)
+- [🌍 Languages](#-languages)
+- [✏️ Editing the Content](#️-editing-the-content)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
-## 🎯 About The Project
+## ✨ Features
 
-This is an **interactive, multilingual CV** designed for **Iqbolshoh Ilhomjonov** — a Full-Stack Developer from Samarkand, Uzbekistan who speaks **5 languages**. The project showcases his linguistic diversity and technical expertise in a modern, glassmorphic interface.
+- 🌐 **Five languages:** English, Russian, Uzbek, Tajik and Persian, switched with one click.
+- 🔄 **Instant switching:** the bio, experience, skills and spoken-language list are rebuilt in place, without a reload.
+- 💾 **Remembers your choice:** the selected language is saved in `localStorage` and restored on the next visit.
+- 🔘 **Active state:** the current language button is highlighted with a gradient.
+- 🍞 **Toast notice:** a short "Language changed!" message confirms each switch.
+- 🧊 **Glassmorphism design:** blurred translucent cards on a deep purple gradient.
+- 🪪 **Profile card:** avatar, name, title, location, university, experience and spoken languages.
+- 💼 **Experience timeline** and 🛠 **skill tags** in the content card.
+- 📱 **Responsive:** two columns on desktop, one column below 850 px.
 
-### Why this project?
-- 🌍 Demonstrates multicultural communication skills
-- 💼 Highlights professional experience dynamically
-- 🎨 Shows modern frontend development abilities
-- 🔄 Interactive language switching without page reload
+## 📸 Screenshots
 
-## 🚀 Features
+| 🇬🇧 English (desktop) | 🇷🇺 Russian (desktop) |
+|---|---|
+| ![English](screenshots/desktop-en.webp) | ![Russian](screenshots/desktop-ru.webp) |
 
-| Feature | Description |
-|---------|-------------|
-| 🌐 **5 Languages** | English, Russian, Uzbek, Tajik, Persian |
-| 💾 **LocalStorage** | Saves preferred language automatically |
-| 🎨 **Glassmorphism UI** | Modern blur effects and gradients |
-| 📱 **Fully Responsive** | Works on mobile, tablet, desktop |
-| 🔘 **Active Button State** | Visual feedback for current language |
-| 🍞 **Toast Notifications** | Smooth alerts when language changes |
-| 📊 **Dynamic Content** | Bio, skills, experience update in real-time |
-| 💼 **Experience Section** | Professional timeline with descriptions |
-| 🛠️ **Skills Tags** | Tech stack visualized beautifully |
-| 🔗 **Social Links** | GitHub, Telegram, Email, LinkedIn |
+| 🇺🇿 Uzbek (desktop) | 🇹🇯 Tajik (desktop) |
+|---|---|
+| ![Uzbek](screenshots/desktop-uz.webp) | ![Tajik](screenshots/desktop-tj.webp) |
 
-## 🗣️ Languages Available
+| 🇮🇷 Persian (desktop) | 🍞 Toast after a switch |
+|---|---|
+| ![Persian](screenshots/desktop-fa.webp) | ![Toast](screenshots/language-switch-toast.webp) |
 
-| Language | Flag | Code |
-|----------|------|------|
-| English | 🇬🇧 | en |
-| Russian | 🇷🇺 | ru |
-| Uzbek | 🇺🇿 | uz |
-| Tajik | 🇹🇯 | tj |
-| Persian (Farsi) | 🇮🇷 | fa |
+**🔘 Language switcher**
 
-## 🛠️ Built With
+![Language switcher](screenshots/language-switcher.webp)
 
-- **HTML5** — Semantic structure
-- **CSS3** — Flexbox, Grid, Custom properties, Animations, Glassmorphism
-- **Vanilla JavaScript** — DOM manipulation, LocalStorage, Event listeners
+| 📱 Mobile, first screen | 📱 Mobile, English | 📱 Mobile, Uzbek | 📱 Mobile, Persian |
+|---|---|---|---|
+| ![Mobile top](screenshots/mobile-top.webp) | ![Mobile English](screenshots/mobile-en.webp) | ![Mobile Uzbek](screenshots/mobile-uz.webp) | ![Mobile Persian](screenshots/mobile-fa.webp) |
 
-## 📂 Project Structure
-```bash
-5-languages-cv/
-├── index.html # Complete CV application
-├── README.md # Project documentation
-└── (optional assets)
-├── preview.png # Screenshot preview
-└── style.css # Extracted CSS (if needed)
-```
+## 🕹 How to Use
 
-
-## 🎨 Color Palette
-
-| Color | Hex | Usage |
-|-------|-----|-------|
-| Dark Purple | `#0f0c29` | Background gradient start |
-| Deep Navy | `#1a1a3e` | Background gradient middle |
-| Dark Slate | `#24243e` | Background gradient end |
-| Blue | `#3b82f6` | Primary accent |
-| Purple | `#8b5cf6` | Secondary gradient |
-| Gold | `#facc15` | Experience titles |
-
-## 📊 Content Structure
-
-### Profile Card (Left Column)
-- Avatar with emoji
-- Name and title (dynamic)
-- Location (Samarkand)
-- Education (Samarkand State University)
-- Experience (3+ years)
-- Languages spoken (dynamic)
-- Social media links
-
-### Dynamic Content (Right Column)
-- **About Me** — Bio in selected language
-- **Experience** — Work history with dates
-- **Tech Skills** — Technology stack tags
+1. 🖱 Open the page. It starts in English, or in the language you picked last time.
+2. 🌐 Click a language button: **English**, **Russian**, **Uzbek**, **Tajik** or **Persian (Farsi)**.
+3. 📖 The name, title, bio, experience, skills and language list change at once.
+4. 🔁 Reload the page: your language is still selected.
 
 ## 🚀 Getting Started
 
-### Local Development
-
-1. **Clone the repository**
 ```bash
 git clone https://github.com/Iqbolshoh/html-multilingual-cv.git
 cd html-multilingual-cv
 ```
 
-## 👨‍💻 Author
+Then either open `index.html` directly in a browser 🖥, or serve the folder locally:
 
-**Iqbolshoh Ilhomjonov**
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
-🚀 Full-Stack Developer
+## 🌍 Languages
 
-🌍 Uzbekistan, Samarqand
+| Language | Flag | Code |
+|---|---|---|
+| English | 🇬🇧 | `en` |
+| Russian | 🇷🇺 | `ru` |
+| Uzbek | 🇺🇿 | `uz` |
+| Tajik | 🇹🇯 | `tj` |
+| Persian (Farsi) | 🇮🇷 | `fa` |
 
-🌐 https://iqbolshoh.uz/
+## ✏️ Editing the Content
 
-💼 Freelancer & Web Developer
+All text lives in the `content` object inside the `<script>` block of `index.html`, one entry per language code:
 
-📈 4+ Years of Experience Building Modern Websites
+```js
+const content = {
+  en: { name, title, bio, skills: [...], experience: [{ title, date, desc }], languagesList },
+  ru: { ... }, uz: { ... }, tj: { ... }, fa: { ... }
+};
+```
 
----
+- ✍️ Change a field in every language to keep the versions in sync.
+- ➕ To add a language, add an entry to `content` and a `<button class="lang-btn" data-lang="xx">` to the switcher.
 
-## ⭐ Support
+## 🗂 Structure
 
-If you like this project, don't forget to leave a star ⭐ on GitHub. Your support helps motivate the development of more open-source projects.
+```text
+html-multilingual-cv/
+├── index.html      # the whole CV: markup, styles and script
+├── screenshots/    # README screenshots (WebP)
+├── LICENSE
+└── README.md
+```
 
-Thank you for visiting this repository!
+## 🛠 Tech Stack
 
-
-## 📜 License
-
-This project is open-source and available under the **MIT License**.
+- 🧱 **HTML5:** semantic page structure.
+- 🎨 **CSS3:** Grid, Flexbox, gradients, `backdrop-filter` glass cards, media queries.
+- ⚙️ **Vanilla JavaScript:** DOM updates, `localStorage`, event listeners.
 
 ## 🤝 Contributing
 
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+Ideas and fixes are welcome! 🙌
+
+1. 🍴 Fork the repository.
+2. 🌿 Create a branch: `git checkout -b feature/my-idea`.
+3. 💾 Commit your change: `git commit -m "Add my idea"`.
+4. 🚀 Push and open a pull request.
+
+## 📄 License
+
+This project is released under the [MIT License](LICENSE).
 
 ## 📬 Connect with Me
 
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let’s connect! You can reach me on these platforms:
+💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://iqbolshoh.uz" target="_blank">
-          <img src="https://img.icons8.com/color/48/domain.png" 
-               height="40" width="40" alt="Website" title="Website" />
-        </a>
-      </td>
-      <td>
-        <a href="mailto:iilhomjonov777@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/gmail.svg"
-               height="40" width="40" alt="Email" title="Email" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/iqbolshoh" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg"
-               height="40" width="40" alt="GitHub" title="GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.linkedin.com/in/iqbolshoh/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/linkedin.svg"
-               height="40" width="40" alt="LinkedIn" title="LinkedIn" />
-        </a>
-      </td>
-      <td>
-        <a href="https://t.me/iqbolshoh_777" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
-               height="40" width="40" alt="Telegram" title="Telegram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://wa.me/998997799333" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
-               height="40" width="40" alt="WhatsApp" title="WhatsApp" />
-        </a>
-      </td>
-      <td>
-        <a href="https://instagram.com/iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-               height="40" width="40" alt="Instagram" title="Instagram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://x.com/iqbolshoh_777" target="_blank">
-          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-               height="40" width="40" alt="X" title="X (Twitter)" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.youtube.com/@Iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-               height="40" width="40" alt="YouTube" title="YouTube" />
-        </a>
-      </td>
-    </tr>
-  </table>
+
+[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998997799333)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh.dev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
+
 </div>
